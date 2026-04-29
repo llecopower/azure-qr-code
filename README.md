@@ -39,7 +39,7 @@ Postman example:
 ### 1. Clone the Repository
 
 ``` bash
-git clone https://github.com/rishabkumar7//azure-qr-code.git
+git clone https://github.com/llecopower/azure-qr-code.git
 cd azure-qr-code/qrCodeGenerator
 ```
 
